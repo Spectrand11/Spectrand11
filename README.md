@@ -2,28 +2,28 @@
 
 **Computer Science Undergraduate | Python-Focused Developer**
 
-I'm a Computer Science undergraduate at the National Open University of Nigeria, developing my software engineering skills through independent learning and practical projects.
+I'm a Computer Science undergraduate at the National Open University of Nigeria and a **Learn2Earn Fellow at Talent Nation (2026–Present)**.
+
+I'm developing my software engineering skills through structured training, independent learning and practical projects.
 
 Python is my primary programming language. I enjoy understanding how things work, solving problems, and turning what I learn into working software.
 
 ## 🛠️ Current Focus
 
 - Python programming and problem-solving
-- Data structures and algorithms
-- Object-oriented programming and clean code
+- Data Structures and Algorithms
+- Object-Oriented Programming
 - Git, GitHub and Linux
 - Building practical command-line applications
-
-I'm also developing my understanding of software engineering beyond the language itself, particularly how applications are structured, maintained and improved.
 
 ## 🚀 Selected Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| [Development Tracker](https://github.com/Spectrand11/development-tracker) | A CLI application for managing development activities, with JSON persistence, validation and summary features. | Python, OOP, JSON |
-| [Lost and Found System](https://github.com/Spectrand11/lost-and-found-system) | A command-line application for reporting, searching, updating and managing found items. | Python |
-| [Password Checker](https://github.com/Spectrand11/password_checker) | A terminal-based tool for assessing password strength. | Python |
-| [Unit Converter](https://github.com/Spectrand11/unit_converter) | A command-line utility for converting between common units. | Python |
+| [Development Tracker](https://github.com/Spectrand11/development-tracker) | CLI application for managing development activities, with JSON persistence, validation and summaries. | Python, OOP, JSON |
+| [Lost and Found System](https://github.com/Spectrand11/lost-and-found-system) | Command-line application for reporting, searching and managing found items. | Python |
+| [Password Checker](https://github.com/Spectrand11/password_checker) | Terminal-based tool for assessing password strength. | Python |
+| [Unit Converter](https://github.com/Spectrand11/unit_converter) | Command-line utility for converting common units. | Python |
 
 These projects represent different stages of my learning and practical development.
 
